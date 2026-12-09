@@ -7,7 +7,7 @@ I specialize in creating web applications using Angular, C#, and ASP.NET with mo
 Let's connect if you're interested in building web applications or discussing the latest in technology and software development.
 
 ## Tools I use
-C# · ASP.NET Core · Entity Framework Core · SQL Server · PostgreSQL · Angular · React · TypeScript · Git
+C# · ASP.NET Core · Entity Framework Core · SQL Server · PostgreSQL · Angular · AngularJs · React · Nextjs · JavaScript · TypeScript · Git
 
 ## Contact
 - Portfolio: https://mohamed-alqadeery.netlify.app/
