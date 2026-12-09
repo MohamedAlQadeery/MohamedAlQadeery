@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Mohamed 👋
 
-<!--
-**MohamedAlQadeery/MohamedAlQadeery** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello! I'm Mohamed AlQadiry, a Full Stack Developer from Gaza with a B.Eng. in Computer Science from the Islamic University of Gaza.
 
-Here are some ideas to get you started:
+I specialize in creating web applications using Angular, C#, and ASP.NET with more than 5 years of experience, and I am currently working on a .NET Diploma at Simulation Academy, where we are learning .NET following clean architecture and best practices and building real-world projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Let's connect if you're interested in building web applications or discussing the latest in technology and software development.
+
+## Tools I use
+C# · ASP.NET Core · Entity Framework Core · SQL Server · PostgreSQL · Angular · React · TypeScript · Git
+
+## Contact
+- Portfolio: https://mohamed-alqadeery.netlify.app/
+- LinkedIn: https://www.linkedin.com/in/mohamed-alqadeery/
+- Email: moh9amad1@gmail.com
